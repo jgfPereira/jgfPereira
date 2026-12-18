@@ -1,16 +1,36 @@
-## Hi there 👋
 
-<!--
-**jgfPereira/jgfPereira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Gonçalo Pereira
 
-Here are some ideas to get you started:
+**Software Engineer · Backend & Distributed Systems**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Software engineer with an MSc in Computer Science and Engineering from
+NOVA FCT, with a background in distributed systems, computer networks
+and software security.
+
+I work on production software, with a focus on backend development,
+application modernization, secure document processing and reliable
+software delivery.
+
+## Technical interests
+
+- Backend engineering and software architecture
+- Distributed systems and computer networks
+- Software security and reliability
+- Cloud infrastructure and development automation
+
+## Technical stack
+
+**Languages:** Java · Go · JavaScript · PHP · SQL · HTML/CSS
+
+**Tools & platforms:** Git · Docker · Google Cloud · GitHub Actions · Maven · Linux
+
+## Research
+
+My master's dissertation was developed within the European TaRDIS
+research project, in collaboration with GMV, focusing on distributed
+systems for satellite swarms and their evaluation in cloud-based
+environments.
+
+---
+
+Madeira, Portugal · [LinkedIn](https://www.linkedin.com/in/jgfpereira/)
